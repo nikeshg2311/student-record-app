@@ -90,3 +90,9 @@ Execution:
 - commit-history.txt – Git commit history.
 - .gitignore – Java/Maven ignore configuration.
 - evidence/ – Execution and Git workflow screenshots.
+
+## Remote Collaboration Demonstration
+
+This section was added directly through GitHub
+to demonstrate retrieving remote repository
+changes using the git pull command.
