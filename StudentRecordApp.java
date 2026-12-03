@@ -44,7 +44,7 @@ public class StudentRecordApp {
         students.add(new Student(109, "Priya", 78));
         students.add(new Student(110, "Rahul", 55));
 
-        System.out.println("===== STUDENT RECORD APPLICATION =====");
+        System.out.println("===== STUDENT MANAGEMENT SYSTEM =====");
 
         System.out.println("Total Students: " + students.size());
 
