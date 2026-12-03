@@ -1,0 +1,33 @@
+# Java compiled files
+*.class
+
+# Maven build output
+target/
+
+# Generated Java archives
+*.jar
+*.war
+*.ear
+
+# Log files
+*.log
+
+# IDE configuration
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Local environment configuration
+.env
+.env.local
