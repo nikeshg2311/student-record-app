@@ -1,7 +1,33 @@
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public class StudentRecordApp {
+
+    // Search student by ID
+    public static Optional<Student> findStudentById(
+            List<Student> students, int id) {
+
+        return students.stream()
+                .filter(student -> student.getStudentId() == id)
+                .findFirst();
+    }
+
+    // Display search result
+    public static void searchStudent(
+            List<Student> students, int id) {
+
+        System.out.println("\nSearching for Student ID: " + id);
+
+        Optional<Student> result =
+                findStudentById(students, id);
+
+        result.ifPresentOrElse(
+                student -> System.out.println(
+                        "Student found: " + student),
+                () -> System.out.println("Student not found.")
+        );
+    }
 
     public static void main(String[] args) {
 
@@ -27,5 +53,11 @@ public class StudentRecordApp {
         for (Student student : students) {
             System.out.println(student);
         }
+
+        // New feature: Search existing student
+        searchStudent(students, 105);
+
+        // New feature: Search nonexistent student
+        searchStudent(students, 999);
     }
 }
